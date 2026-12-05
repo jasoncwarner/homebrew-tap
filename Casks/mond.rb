@@ -1,6 +1,6 @@
 cask "mond" do
-  version "0.9.14"
-  sha256 "c358619f60e09b9003c5e7385f955a8fe328cc1dc46e041320ab5c8ae107aed3"
+  version "0.9.15"
+  sha256 "d528ad19e8dc4393bd089a742c963e081328a0b5317578360761214257d18ad2"
 
   url "https://raw.githubusercontent.com/jasoncwarner/mondo-releases/main/Mond-#{version}.zip"
   name "Mond"
